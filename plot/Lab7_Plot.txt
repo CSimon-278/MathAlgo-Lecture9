@@ -1,0 +1,6 @@
+--- Image Quality Metrics Comparison ---
+Method | PSNR (dB) | SSIM
+----------------------|-----------|----------
+Noisy Image |  28.0878 |   0.6304
+Traditional (Wiener) |  32.0692 |   0.8815
+AI (DnCNN) |  32.5214 |   0.8975
